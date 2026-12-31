@@ -1,0 +1,785 @@
+{
+ "debut_par_defaut": "2027-01-04",
+ "duree_semaines": 12,
+ "programme": {
+  "1": {
+   "seance": "A",
+   "extra": "10 min de marche"
+  },
+  "2": {
+   "cardio": "marche_inclinee",
+   "bloc_mollets": true
+  },
+  "3": {
+   "seance": "B",
+   "extra": "10 min de marche"
+  },
+  "4": {
+   "cardio": "velo_ou_marche_inclinee",
+   "duree": "30 à 40 min"
+  },
+  "5": {
+   "seance": "C",
+   "extra": "10 min de marche"
+  },
+  "6": {
+   "cardio": "natation_aquabike_velo",
+   "duree": "40 min",
+   "remplacable_par": "course"
+  },
+  "7": {
+   "cardio": "balade_a_plat",
+   "duree": "30 à 45 min",
+   "bloc_mollets": true
+  }
+ },
+ "seances": {
+  "A": {
+   "titre": "bas du corps et dos",
+   "exercices": [
+    {"nom": "Presse à cuisses", "series": 3, "reps": "10-12", "point_cle": "Pieds à plat, genoux dans l’axe"},
+    {"nom": "Hip thrust", "series": 3, "reps": "10-12", "point_cle": "Serre les fessiers 1 s en haut"},
+    {"nom": "Leg curl assis", "series": 3, "reps": "12", "point_cle": "Descente en 3 s"},
+    {"nom": "Tirage vertical", "series": 3, "reps": "10", "point_cle": "Coudes vers les côtes"},
+    {"nom": "Mollets debout", "series": 3, "reps": "12-15", "point_cle": "Amplitude complète, descente lente"},
+    {"nom": "Gainage planche", "series": 3, "reps": "30 s", "point_cle": "Bassin rentré"}
+   ]
+  },
+  "B": {
+   "titre": "haut du corps",
+   "exercices": [
+    {"nom": "Développé couché, haltères ou machine", "series": 3, "reps": "8-12", "point_cle": "Omoplates serrées"},
+    {"nom": "Rowing assis à la poulie", "series": 3, "reps": "10-12", "point_cle": "Buste fixe"},
+    {"nom": "Développé épaules, haltères", "series": 3, "reps": "10", "point_cle": "Assis, dos soutenu"},
+    {"nom": "Élévations latérales", "series": 2, "reps": "15", "point_cle": "Léger et propre"},
+    {"nom": "Biceps puis triceps à la poulie", "series": 2, "reps": "12 chacun", "point_cle": "Enchaînés"},
+    {"nom": "Mollets assis", "series": 3, "reps": "15", "point_cle": "Pause 1 s en haut"}
+   ]
+  },
+  "C": {
+   "titre": "corps entier",
+   "exercices": [
+    {"nom": "Soulevé de terre roumain, haltères", "series": 3, "reps": "10", "point_cle": "Dos plat, hanches vers l’arrière"},
+    {"nom": "Montée sur box basse", "series": 3, "reps": "10 par jambe", "point_cle": "Pose le pied, sans sauter"},
+    {"nom": "Rowing un bras", "series": 3, "reps": "10 par côté", "point_cle": "Tire vers la hanche"},
+    {"nom": "Pompes, surélevées si besoin", "series": 3, "reps": "8-12", "point_cle": "Corps gainé"},
+    {"nom": "Abduction des hanches", "series": 2, "reps": "15", "point_cle": "Contrôle le retour"},
+    {"nom": "Mollets debout", "series": 3, "reps": "12-15", "point_cle": "Comme en séance A"}
+   ]
+  }
+ },
+ "consignes_seance": [
+  "Échauffement 8 min : 5 min de vélo ou de marche, chevilles, hanches, puis une série légère du premier exercice",
+  "Garde 2 répétitions en réserve",
+  "Souffle en poussant, ne bloque pas l’air",
+  "Repos 90 s en marchant, pas debout immobile",
+  "Haut de la fourchette atteint sur toutes les séries : monte de 2 à 5 % la fois suivante"
+ ],
+ "marche_inclinee": [
+  {
+   "semaines": [
+    1,
+    2
+   ],
+   "duree": "20 à 25 min",
+   "vitesse": "4,5 à 5 km/h",
+   "pente": "3 à 5 %"
+  },
+  {
+   "semaines": [
+    3,
+    4
+   ],
+   "duree": "30 min",
+   "vitesse": "5 km/h",
+   "pente": "5 à 6 %"
+  },
+  {
+   "semaines": [
+    5,
+    8
+   ],
+   "duree": "35 min",
+   "vitesse": "5 à 5,5 km/h",
+   "pente": "6 à 8 %"
+  },
+  {
+   "semaines": [
+    9,
+    12
+   ],
+   "duree": "40 min",
+   "vitesse": "5 à 6 km/h",
+   "pente": "8 à 10 %"
+  }
+ ],
+ "course": [
+  {
+   "palier": 1,
+   "seance": "8 × (1 min course, 2 min marche)"
+  },
+  {
+   "palier": 2,
+   "seance": "8 × (2 min course, 1 min marche)"
+  },
+  {
+   "palier": 3,
+   "seance": "5 × (5 min course, 1 min marche)"
+  },
+  {
+   "palier": 4,
+   "seance": "25 à 30 min en continu, allure facile"
+  }
+ ],
+ "bloc_mollets": [
+  {"nom": "Montées sur pointes, deux jambes", "s1_4": "3 × 12 au sol", "s5_8": "3 × 15 sur une marche", "s9_12": "3 × 12 sur une marche, avec charge"},
+  {"nom": "Montées sur pointes, genoux fléchis", "s1_4": "2 × 12", "s5_8": "3 × 12", "s9_12": "3 × 15"},
+  {"nom": "Montée une jambe", "s1_4": null, "s5_8": "2 × 6 par jambe", "s9_12": "3 × 8 par jambe"},
+  {"nom": "Flexion du pied avec élastique", "s1_4": "2 × 15", "s5_8": "2 × 20", "s9_12": "3 × 20"},
+  {"nom": "Équilibre sur un pied", "s1_4": "2 × 30 s", "s5_8": "2 × 45 s", "s9_12": "2 × 45 s yeux fermés"}
+ ],
+ "routine_jambes": [
+  {
+   "id": "reveil",
+   "moment": "Au réveil",
+   "duree": "3 min",
+   "etapes": [
+    "30 flexions de chevilles, encore au lit",
+    "20 cercles par pied",
+    "1 min de pédalage",
+    "Enfiler la compression (jour statique)"
+   ]
+  },
+  {
+   "id": "pauses",
+   "moment": "Dans la journée",
+   "duree": "1 à 2 min par heure",
+   "compteur": 6,
+   "etapes": [
+    "Se lever et marcher. Assis : 20 flexions de chevilles. Debout : 15 montées sur la pointe des pieds"
+   ]
+  },
+  {
+   "id": "midi",
+   "moment": "Midi",
+   "duree": "10 à 15 min",
+   "etapes": [
+    "Marche après le déjeuner"
+   ]
+  },
+  {
+   "id": "retour",
+   "moment": "En rentrant",
+   "duree": "10 min",
+   "etapes": [
+    "Jambes surélevées, genoux souples",
+    "Retirer la compression"
+   ]
+  },
+  {
+   "id": "douche",
+   "moment": "Douche",
+   "duree": "2 min",
+   "etapes": [
+    "Eau fraîche des chevilles vers les cuisses"
+   ]
+  },
+  {
+   "id": "soir",
+   "moment": "Soir",
+   "duree": "5 min",
+   "etapes": [
+    "Étirement mollet genou tendu, 2 × 45 s par jambe",
+    "Étirement mollet genou fléchi, 2 × 45 s par jambe",
+    "Massage léger de la cheville vers le genou, seulement si les deux jambes sont comme d’habitude"
+   ]
+  },
+  {
+   "id": "nuit",
+   "moment": "Nuit",
+   "etapes": [
+    "Pieds du lit surélevés de 10 à 15 cm"
+   ]
+  }
+ ],
+ "eau": {
+  "objectif_ml": 2000,
+  "par_heure_de_sport_ml": 500
+ },
+ "pas": {
+  "ajout_toutes_les_2_semaines": 1000,
+  "plafond": 10000
+ },
+ "preparation_cuisine": {
+  "7": [
+   "Poulet mexicain du lundi midi",
+   "Omelette au four du lundi soir",
+   "Dahl du mardi midi",
+   "Overnight oats du mercredi",
+   "Laver légumes et crudités"
+  ],
+  "3": [
+   "Patate douce du jeudi midi",
+   "Bolognaise du vendredi midi",
+   "Crudités du jeudi au samedi"
+  ]
+ },
+ "paliers_kcal": [
+  {
+   "ajout": 0,
+   "texte": ""
+  },
+  {
+   "ajout": 200,
+   "texte": "60 g de pain complet + 1 c. à café d’huile"
+  },
+  {
+   "ajout": 400,
+   "texte": "60 g de pain complet + 1 c. à café d’huile + 30 g de féculents crus au dîner + 15 g de noix ou d’amandes"
+  }
+ ],
+ "echanges": [
+  {
+   "pour": "100 g de poulet ou dinde",
+   "choix": [
+    "140 g de poisson blanc",
+    "120 g de crevettes",
+    "85 g de steak 5 %",
+    "75 g de tofu (moins protéiné)",
+    "55 g de saumon"
+   ]
+  },
+  {
+   "pour": "60 g de riz cru",
+   "choix": [
+    "60 g de pâtes, quinoa ou boulgour crus",
+    "85 g de pain complet",
+    "260 g de pommes de terre",
+    "180 g de légumes secs en bocal"
+   ]
+  },
+  {
+   "pour": "150 g de skyr",
+   "choix": [
+    "190 g de fromage blanc 0 %",
+    "120 g de fromage blanc 3 %",
+    "150 g de yaourt nature"
+   ]
+  },
+  {
+   "pour": "1 orange (150 g)",
+   "choix": [
+    "130 g de pomme",
+    "120 g de kiwi",
+    "80 g de banane",
+    "160 g de fruits rouges"
+   ]
+  },
+  {
+   "pour": "15 g d’amandes",
+   "choix": [
+    "13 g de noix",
+    "10 g d’huile",
+    "45 g d’avocat",
+    "16 g de chocolat noir"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "rayon": "Viandes, poissons, œufs",
+   "articles": [
+    "Poulet 200 g",
+    "dinde 290 g",
+    "bœuf haché 5 % 325 g",
+    "jambon blanc 70 g",
+    "cabillaud 180 g",
+    "saumon 90 g",
+    "crevettes 230 g",
+    "10 œufs"
+   ]
+  },
+  {
+   "rayon": "Frais",
+   "articles": [
+    "Skyr 1,2 kg",
+    "fromage blanc 0 % 950 g",
+    "yaourt nature 100 g",
+    "lait 100 ml",
+    "feta 30 g",
+    "parmesan 30 g"
+   ]
+  },
+  {
+   "rayon": "Légumes",
+   "articles": [
+    "Crudités et salade 1,4 kg",
+    "épinards 210 g",
+    "poivrons 200 g",
+    "chou-fleur 300 g",
+    "carottes 400 g",
+    "haricots verts 300 g",
+    "courgette 100 g",
+    "butternut 150 g",
+    "poêlée de légumes 250 g",
+    "pommes de terre 520 g",
+    "patates douces 470 g",
+    "½ avocat"
+   ]
+  },
+  {
+   "rayon": "Fruits",
+   "articles": [
+    "4 kiwis",
+    "4 oranges",
+    "3 pommes",
+    "3 bananes",
+    "fruits rouges ou myrtilles surgelés 550 g"
+   ]
+  },
+  {
+   "rayon": "Épicerie",
+   "articles": [
+    "Avoine 315 g",
+    "riz 130 g",
+    "pâtes 155 g",
+    "nouilles 60 g",
+    "quinoa 30 g",
+    "pain complet 90 g",
+    "lentilles corail 75 g",
+    "lentilles en bocal 160 g",
+    "haricots rouges 150 g",
+    "maïs 80 g",
+    "coulis de tomate 200 g",
+    "lait de coco allégé 60 ml",
+    "chia 20 g",
+    "amandes 50 g",
+    "noix 45 g",
+    "chocolat noir 15 g",
+    "huiles d’olive et de colza"
+   ]
+  }
+ ],
+ "menus": [
+  {
+   "jour": 1,
+   "nom": "Lundi",
+   "kcal": 1655,
+   "proteines_g": 106,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Bowl fromage blanc, avoine, fruits rouges, amandes",
+     "kcal": 425,
+     "repere": "Alexia p. 9",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Fromage blanc 0 %", "g": 250},
+      {"nom": "Flocons d’avoine", "g": 45},
+      {"nom": "Fruits rouges surgelés", "g": 100},
+      {"nom": "Amandes", "g": 15}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Poulet mexicain, riz et poivrons, 1 kiwi",
+     "kcal": 500,
+     "repere": "Sèche p. 134",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Kiwi", "g": 80}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Skyr et banane",
+     "kcal": 190,
+     "repere": "Sèche p. 51",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Skyr nature 0 %", "g": 150},
+      {"nom": "Banane", "g": 110}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Omelette au four aux épinards, salade, pain complet, 1 pomme",
+     "kcal": 540,
+     "repere": "Sèche p. 141",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 150},
+      {"nom": "Huile de colza", "g": 8},
+      {"nom": "Pain complet", "g": 50},
+      {"nom": "Pomme", "g": 130}
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "nom": "Mardi",
+   "kcal": 1705,
+   "proteines_g": 117,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Fluffy pancakes, fruits rouges, noix",
+     "kcal": 415,
+     "repere": "Sèche p. 105",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Fruits rouges surgelés", "g": 100},
+      {"nom": "Noix", "g": 5}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Dahl de lentilles corail et riz, crudités, 1 orange",
+     "kcal": 625,
+     "repere": "Sèche p. 132",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 100},
+      {"nom": "Orange", "g": 150}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Skyr et noix",
+     "kcal": 160,
+     "repere": "Sèche p. 51",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Skyr nature 0 %", "g": 150},
+      {"nom": "Noix", "g": 10}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Cabillaud, chou-fleur, pommes de terre, 1 kiwi",
+     "kcal": 505,
+     "repere": "Alexia p. 10",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Cabillaud", "g": 180},
+      {"nom": "Légumes à cuire", "g": 300},
+      {"nom": "Huile d’olive", "g": 10},
+      {"nom": "Pommes de terre", "g": 170},
+      {"nom": "Kiwi", "g": 80}
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "nom": "Mercredi",
+   "kcal": 1730,
+   "proteines_g": 133,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Overnight oats aux myrtilles, amandes",
+     "kcal": 410,
+     "repere": "Sèche p. 95",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Amandes", "g": 12}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Pâtes au poulet, sauce épinards, crudités, 1 orange",
+     "kcal": 630,
+     "repere": "Sèche p. 124",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 100},
+      {"nom": "Huile de colza", "g": 8},
+      {"nom": "Orange", "g": 150}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Skyr et banane",
+     "kcal": 190,
+     "repere": "Sèche p. 51",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Skyr nature 0 %", "g": 150},
+      {"nom": "Banane", "g": 110}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Dinde, haricots verts, quinoa, 1 kiwi",
+     "kcal": 500,
+     "repere": "Alexia p. 11",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Escalope de dinde", "g": 150},
+      {"nom": "Légumes à cuire", "g": 300},
+      {"nom": "Huile d’olive", "g": 10},
+      {"nom": "Quinoa", "g": 30},
+      {"nom": "Kiwi", "g": 80}
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "nom": "Jeudi",
+   "kcal": 1590,
+   "proteines_g": 107,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Bowl fromage blanc, avoine, pomme, noix",
+     "kcal": 440,
+     "repere": "Alexia p. 12",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Fromage blanc 0 %", "g": 250},
+      {"nom": "Flocons d’avoine", "g": 40},
+      {"nom": "Pomme", "g": 130},
+      {"nom": "Noix", "g": 15}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Steak 5 %, patate douce, salade de crudités, 1 kiwi",
+     "kcal": 510,
+     "repere": "Alexia p. 9",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Bœuf haché 5 %", "g": 125},
+      {"nom": "Patate douce", "g": 220},
+      {"nom": "Crudités et salade", "g": 200},
+      {"nom": "Huile de colza", "g": 8},
+      {"nom": "Kiwi", "g": 80}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Tartine de pain complet au jambon",
+     "kcal": 180,
+     "repere": "Alexia p. 12",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Pain complet", "g": 40},
+      {"nom": "Jambon blanc dégraissé", "g": 70}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Curry de crevettes, nouilles et carottes, crudités",
+     "kcal": 460,
+     "repere": "Sèche p. 126",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 100}
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "nom": "Vendredi",
+   "kcal": 1745,
+   "proteines_g": 117,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Bowl fromage blanc, avoine, fruits rouges, amandes",
+     "kcal": 425,
+     "repere": "Alexia p. 13",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Fromage blanc 0 %", "g": 250},
+      {"nom": "Flocons d’avoine", "g": 45},
+      {"nom": "Fruits rouges surgelés", "g": 100},
+      {"nom": "Amandes", "g": 15}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Pâtes à la bolognaise, crudités, 1 orange",
+     "kcal": 615,
+     "repere": "Sèche p. 123",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 100},
+      {"nom": "Orange", "g": 150}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Skyr et noix",
+     "kcal": 175,
+     "repere": "Sèche p. 51",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Skyr nature 0 %", "g": 150},
+      {"nom": "Noix", "g": 12}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Saumon, pommes de terre, sauce au yaourt, salade",
+     "kcal": 530,
+     "repere": "Sèche p. 135",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 150},
+      {"nom": "Huile de colza", "g": 8}
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "nom": "Samedi",
+   "kcal": 1750,
+   "proteines_g": 116,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Fluffy pancakes et fruits rouges",
+     "kcal": 380,
+     "repere": "Sèche p. 105",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Fruits rouges surgelés", "g": 100}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Salade haricots rouges, maïs, avocat, feta",
+     "kcal": 500,
+     "repere": "Alexia p. 13",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Haricots rouges en bocal", "g": 150},
+      {"nom": "Maïs en boîte", "g": 80},
+      {"nom": "Avocat", "g": 50},
+      {"nom": "Feta", "g": 30},
+      {"nom": "Crudités et salade", "g": 200},
+      {"nom": "Huile de colza", "g": 5}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Fromage blanc et amandes",
+     "kcal": 160,
+     "repere": "Alexia p. 11",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Fromage blanc 0 %", "g": 200},
+      {"nom": "Amandes", "g": 10}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Repas plaisir : nuggets à l’avoine, frites de patate douce, 2 carrés de chocolat",
+     "kcal": 710,
+     "repere": "Alexia p. 20",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Escalope de dinde", "g": 140},
+      {"nom": "Flocons d’avoine", "g": 30},
+      {"nom": "Œufs", "g": 30},
+      {"nom": "Patate douce", "g": 250},
+      {"nom": "Huile d’olive", "g": 8},
+      {"nom": "Crudités et salade", "g": 150},
+      {"nom": "Chocolat noir 70 %", "g": 15}
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "nom": "Dimanche",
+   "kcal": 1585,
+   "proteines_g": 124,
+   "repas": [
+    {
+     "id": "petit_dej",
+     "moment": "Petit déjeuner",
+     "titre": "Pancakes avoine, œufs, banane, avec du skyr",
+     "kcal": 435,
+     "repere": "Alexia p. 15",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Flocons d’avoine", "g": 45},
+      {"nom": "Œufs", "g": 110},
+      {"nom": "Banane", "g": 60},
+      {"nom": "Skyr nature 0 %", "g": 100}
+     ]
+    },
+    {
+     "id": "dejeuner",
+     "moment": "Déjeuner",
+     "titre": "Hachis parmentier au butternut, salade, 1 pomme",
+     "kcal": 525,
+     "repere": "Sèche p. 131",
+     "portion_recette": true,
+     "ingredients": [
+      {"nom": "Crudités et salade", "g": 150},
+      {"nom": "Huile de colza", "g": 5},
+      {"nom": "Pomme", "g": 150}
+     ]
+    },
+    {
+     "id": "collation",
+     "moment": "Collation",
+     "titre": "Skyr et 1 orange",
+     "kcal": 160,
+     "repere": "Sèche p. 51",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Skyr nature 0 %", "g": 150},
+      {"nom": "Orange", "g": 150}
+     ]
+    },
+    {
+     "id": "diner",
+     "moment": "Dîner",
+     "titre": "Crevettes, lentilles, poêlée de légumes",
+     "kcal": 465,
+     "repere": "Alexia p. 15",
+     "portion_recette": false,
+     "ingredients": [
+      {"nom": "Crevettes décortiquées", "g": 130},
+      {"nom": "Lentilles cuites ou en bocal", "g": 160},
+      {"nom": "Légumes à cuire", "g": 250},
+      {"nom": "Huile d’olive", "g": 10}
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+# Exports de données personnelles : jamais dans Git
+sauvegarde-*.json
+# Réglages locaux de cet ordinateur
+.claude
